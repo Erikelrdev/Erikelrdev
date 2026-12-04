@@ -22,6 +22,7 @@ Estudo Engenharia de Software e sou apaixonado por tecnologia. Gosto de resolver
 
 ### Tecnologias que estudo
 
+<img width="30" alt="JavaScript" title="JavaScript · minha linguagem principal" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg">&nbsp;&nbsp;
 <img width="30" alt="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg">&nbsp;&nbsp;
 <img width="30" alt="Arduino" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg">&nbsp;&nbsp;
 <img width="30" alt="C++" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg">&nbsp;&nbsp;
@@ -33,11 +34,11 @@ Estudo Engenharia de Software e sou apaixonado por tecnologia. Gosto de resolver
 
 <br clear="all">
 
-### Estatísticas do GitHub
+### Estatísticas do GitHub e minha stack
 
 <p>
   <img width="55%" alt="Estatísticas de Yan no GitHub" src="https://github-readme-stats-two-omega-43.vercel.app/api?username=ericklaradiasyan-gif&show_icons=true&locale=pt-br&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=Minhas%20estat%C3%ADsticas">
-  &nbsp;&nbsp;<img width="36%" alt="Linguagens dos repositórios públicos" src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=ericklaradiasyan-gif&layout=compact&custom_title=Linguagens&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff">
+  &nbsp;&nbsp;<img width="36%" alt="Stack com JavaScript como linguagem principal, além de Java, HTML, CSS e PHP" title="Barra ilustrativa das tecnologias que estudo" src="https://raw.githubusercontent.com/ericklaradiasyan-gif/Erike.dev/main/assets/stack.svg">
 </p>
 
 <picture>
