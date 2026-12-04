@@ -37,7 +37,7 @@ Estudo Engenharia de Software e sou apaixonado por tecnologia. Gosto de resolver
 ### Estatísticas do GitHub e minha stack
 
 <p>
-  <img width="55%" alt="Estatísticas de Erike.dev no GitHub" src="https://github-readme-stats-two-omega-43.vercel.app/api?username=ericklaradiasyan-gif&show_icons=true&locale=pt-br&rank_icon=github&cache_seconds=14400&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=Erike.dev%20no%20GitHub">
+  <img width="55%" alt="Estatísticas de Erike.dev no GitHub" src="https://github-readme-stats-two-omega-43.vercel.app/api?username=ericklaradiasyan-gif&show_icons=true&locale=pt-br&hide=contribs&rank_icon=github&cache_seconds=14400&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=Erike.dev%20no%20GitHub">
   &nbsp;&nbsp;<img width="36%" alt="Stack com JavaScript como linguagem principal, além de Java, HTML, CSS e PHP" title="Barra ilustrativa das tecnologias que estudo" src="https://raw.githubusercontent.com/ericklaradiasyan-gif/Erike.dev/main/assets/stack.svg">
 </p>
 
