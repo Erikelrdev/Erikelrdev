@@ -7,7 +7,9 @@
 
 ---
 
-Olá! Sou **Yan Erike Lara Dias**, estudante de **Engenharia de Software**. Gosto de entender como os sistemas funcionam por dentro. Na faculdade, uso SQL para organizar dados, desenho modelos em UML e estudo como um robô com Arduino decide para onde ir a partir das leituras dos sensores.
+Hi, I'm **Erike.dev**!
+
+Software Engineering student passionate about technology, problem-solving, and turning ideas into meaningful projects. Always learning, building, and evolving.
 
 ---
 
