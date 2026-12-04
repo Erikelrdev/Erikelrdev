@@ -13,7 +13,7 @@ Estudo Engenharia de Software e sou apaixonado por tecnologia. Gosto de resolver
 
 ---
 
-<img align="right" height="190" alt="Silhueta em preto e branco entre nuvens de fumaça" src="./perfil.png">
+<img align="right" height="190" alt="Silhueta em preto e branco entre nuvens de fumaça" src="./perfil.gif">
 
 ### Onde me encontrar
 
