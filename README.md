@@ -43,5 +43,5 @@ Estudo Engenharia de Software e sou apaixonado por tecnologia. Gosto de resolver
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ericklaradiasyan-gif/Erike.dev/snake-animation/dark.svg">
-  <img alt="Cobrinha percorrendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/ericklaradiasyan-gif/Erike.dev/snake-animation/light.svg">
+  <img alt="Cobrinha percorrendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/ericklaradiasyan-gif/Erike.dev/snake-animation/dark.svg">
 </picture>
