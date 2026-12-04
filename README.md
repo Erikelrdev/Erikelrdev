@@ -7,9 +7,9 @@
 
 ---
 
-Hi, I'm **Erike.dev**!
+Olá, sou **Erike.dev**!
 
-Software Engineering student passionate about technology, problem-solving, and turning ideas into meaningful projects. Always learning, building, and evolving.
+Estudo Engenharia de Software e sou apaixonado por tecnologia. Gosto de resolver problemas e transformar ideias em projetos que fazem a diferença. Estou sempre aprendendo, criando e evoluindo.
 
 ---
 
