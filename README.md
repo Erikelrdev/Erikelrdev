@@ -18,7 +18,7 @@ Estudo Engenharia de Software e sou apaixonado por tecnologia. Gosto de resolver
 ### Onde me encontrar
 
 [![E-mail](https://img.shields.io/badge/E--mail-000000?style=for-the-badge)](mailto:ericklaradiasyan@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge)](https://www.linkedin.com/in/revonai-3-042990306/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge)](https://www.linkedin.com/in/erike-dev-042990306/)
 
 ### Tecnologias que estudo
 
